@@ -1,0 +1,15 @@
+.carousel3 {
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  gap: 1rem;
+}
+
+.images img {
+  width: 200px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
