@@ -1,3 +1,10 @@
+I made this template to show some different options for a picture carousel on your homepage. You can use the code of the one you like.
+It is always implemented in 2 files:
+
+    - Carousel.jsx
+    - Carousel.css
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
